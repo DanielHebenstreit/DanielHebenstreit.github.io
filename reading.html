@@ -41,6 +41,12 @@
         <div class="reading-list" data-pinned-list role="list">
           <article class="reading-entry" role="listitem">
             <div class="reading-date">
+              <time datetime="2026-11-04">4</time>–<time datetime="2026-11-05">5 November 2026</time><span class="pin-marker">Selected</span>
+            </div>
+            <div class="reading-content"><details class="reading-details"><summary><a href="https://arxiv.org/abs/2602.15730" rel="noopener noreferrer">CDSM — A. Venugopal, J. Spiess, A. Feder &amp; O. Feldman, “Causal Effect Estimation with Latent Textual Treatments”</a></summary><div class="reading-notes"><p>Citation: Feldman, O., Venugopal, A., Spiess, J., &amp; Feder, A. (2026). Causal effect estimation with latent textual treatments. arXiv:2602.15730.</p><p>TBD soon.</p></div></details></div>
+          </article>
+          <article class="reading-entry" role="listitem">
+            <div class="reading-date">
               <time datetime="2026-10-29">29 October 2026</time><span class="pin-marker">Selected</span>
             </div>
             <div class="reading-content"><details class="reading-details"><summary>ODSC — Bang Liu, “From Single Agent Evolution to Multi-Agent Synergy”</summary><div class="reading-notes"><p>Sincerely, two interesting keypoints;</p><p>1) Long-running agents with evolving skills can catastrophically forget or accumulate unmanageable skill libraries. Programmatic Skill Networks addresses this by representing skills as executable functions in a dependency graph, which an LLM continually repairs and restructures using execution feedback. This process can be viewed as analogous to neural-network optimization:</p><p>Backpropagation: execution-trace-based symbolic credit assignment identifies which invoked skills likely contributed to a failure and proposes localized code repairs.</p><p>Learning-rate scheduling: maturity-aware update gating modifies new or unreliable skills more readily while protecting proven ones.</p><p>Architecture search: rollback-validated refactoring merges, generalizes and prunes the network of functions.</p><p>Takeaways for in practice use?: Failed run → let executor store a skill-level execution trace → a validator identifies the likely faulty skill → a skill’s previous reliability determines how much evidence is required before changing it → the optimizer creates a new version → previous cases are retested → activate or roll back. Additionally, periodically: a restructuring LLM reviews the entire skill graph → merges, generalizes or prunes skills → retest → activate or roll back.</p><p>2) Should you use one agent or many under the same budget? Multi-agent systems offer specialization, parallelism and diverse perspectives, but also introduce:</p><p>• Communication loss: reasoning is compressed between agents.</p><p>• Context bottlenecks: coordinators cannot process unlimited outputs.</p><p>• Correlated errors: similar agents often fail in similar ways.</p><p>• Coordination costs: communication consumes part of the budget.</p><p>Chains lose information across handoffs; stars are limited by the coordinator’s context; hierarchies reduce that bottleneck but add further information loss. More agents help only if each layer amplifies rather than degrades the signal, and if this organizational gain exceeds what the same budget could achieve with one stronger agent. Hierarchies therefore mainly become useful when centralized coordination reaches its context limit.</p></div></details></div>
@@ -54,9 +60,51 @@
             <h2>Full record</h2>
             <p class="section-description">Everything I’ve read or attended, most recent first.</p>
           </div>
-          <p class="section-note" data-reading-count>11 entries</p>
+          <p class="section-note" data-reading-count>18 entries</p>
         </div>
         <div class="reading-list" data-reading-list role="list">
+          <article class="reading-entry" role="listitem">
+            <div class="reading-date">
+              <time datetime="2026-11-04">4</time>–<time datetime="2026-11-05">5 November 2026</time>
+            </div>
+            <div class="reading-content"><details class="reading-details"><summary>CDSM — Debate: Nick Huntington-Klein &amp; Vasilis Syrgkanis, “The role of agentic AI in causal inference”</summary><div class="reading-notes"><p>In this debate, Nick and Vasilis were supposed to take opposing sides, with Nick being the sceptic about AI in causal inference and Vasilis the enthusiast. In the end, though, they were actually not that far apart: both agreed that AI will probably not do the meaningful or creative part of causal research, but that, with a thorough harness, it can automate many of the tasks around it and solve selected research questions. The idea of AI replacing researchers appears to be a hot topic right now, as it came up in several talks throughout CDSM.</p></div></details></div>
+          </article>
+          <article class="reading-entry" role="listitem">
+            <div class="reading-date">
+              <time datetime="2026-11-04">4</time>–<time datetime="2026-11-05">5 November 2026</time>
+            </div>
+            <div class="reading-content"><details class="reading-details"><summary>CDSM — Teppo Felin, Keynote</summary><div class="reading-notes"><p>Loved this talk for making me rethink this perspective: AI works with patterns in data based on existing information and extrapolates from there. Humans, however, can establish theories about how the world works causally, even when these theories are not supported by the available data at all. More intuitively, when thinking about the Wright brothers: the consensus based on the experimental data at the time was that the flight of heavy objects could not work. However, their causal perspective (theory) allowed them to break the problem down into lift, propulsion and control, and to run experiments that generated the data they actually needed.</p><p>Takeaway: Think about a theory before starting a project, and not only about the data. Also made me wonder how we could teach AI to reason in a similar way.</p></div></details></div>
+          </article>
+          <article class="reading-entry" role="listitem">
+            <div class="reading-date">
+              <time datetime="2026-11-04">4</time>–<time datetime="2026-11-05">5 November 2026</time>
+            </div>
+            <div class="reading-content"><h3>CDSM — J. Dul &amp; G. Haan, “Better Business Decisions through a New Causal Perspective”</h3></div>
+          </article>
+          <article class="reading-entry" role="listitem">
+            <div class="reading-date">
+              <time datetime="2026-11-04">4</time>–<time datetime="2026-11-05">5 November 2026</time>
+            </div>
+            <div class="reading-content"><details class="reading-details"><summary><a href="https://arxiv.org/abs/2602.15730" rel="noopener noreferrer">CDSM — A. Venugopal, J. Spiess, A. Feder &amp; O. Feldman, “Causal Effect Estimation with Latent Textual Treatments”</a></summary><div class="reading-notes"><p>Citation: Feldman, O., Venugopal, A., Spiess, J., &amp; Feder, A. (2026). Causal effect estimation with latent textual treatments. arXiv:2602.15730.</p><p>TBD soon.</p></div></details></div>
+          </article>
+          <article class="reading-entry" role="listitem">
+            <div class="reading-date">
+              <time datetime="2026-11-04">4</time>–<time datetime="2026-11-05">5 November 2026</time>
+            </div>
+            <div class="reading-content"><details class="reading-details"><summary>CDSM — J. Vogel, M. Filipovic &amp; J. Cordier, “Learning Whom to Discharge: Causal Machine Learning for ICU Patient Prioritization Under Capacity Constraints”</summary><div class="reading-notes"><p>Citation: Vogel, J., Filipovic, M., &amp; Cordier, J. (2026). Learning whom to discharge: Causal machine learning for ICU patient prioritization under capacity constraints [Conference paper]. Causal Data Science Meeting 2026.</p></div></details></div>
+          </article>
+          <article class="reading-entry" role="listitem">
+            <div class="reading-date">
+              <time datetime="2026-11-04">4</time>–<time datetime="2026-11-05">5 November 2026</time>
+            </div>
+            <div class="reading-content"><details class="reading-details"><summary>CDSM — A. Shankar, “Your Agent Ran the Experiment Wrong: Causal Guardrails for Analytical Agents”</summary><div class="reading-notes"><p>Citation: Shankar, A. (2026). Your agent ran the experiment wrong: Causal guardrails for analytical agents [Conference presentation]. Causal Data Science Meeting 2026.</p><p>How can AI agents reuse experimental results for new stakeholder questions without going beyond what the original study established?</p><p>Propose Solution - Evidence gates:</p><p>• Specify: Define the new question: population, intervention, comparator, outcome, and time horizon.</p><p>• Retrieve: Recover the original experiment’s design, implementation, results, and limitations.</p><p>• Verify applicability: Check whether the evidence supports the new claim and what additional evidence is needed. If repeating calculations, check them against the original design.</p><p>• Authorize: Answer what the evidence supports and clearly state any remaining gaps.</p><p>I found the concept insightful, although the technical implementation wasn’t clarified in the talk. To make the proposed workflow more clear, I tried to map the talk’s synthetic onboarding example onto the four proposed steps (with AI assistance). No supporting evaluation results were given that quantify the effectiveness in the talk.</p><p>Example: An experiment found that assisted onboarding plus extra sales support increased conversion from 18% to 20% among demo requesters. Months later, a stakeholder asks: “Should we offer assisted onboarding to all new customers, without extra sales support?”</p><p>• Specify: Define the new question: onboarding alone versus standard onboarding, for all new customers, measured by paid conversion within 60 days.</p><p>• Retrieve: Recover the original study’s design, implementation records, and results. Establish that it tested a combined package only among demo requesters.</p><p>• Verify applicability: Compare the new question with the original evidence. Check whether additional evidence supports separating the onboarding effect and generalizing to all new customers.</p><p>• Authorize: If those gaps remain, report the supported result and explain that the original study alone does not justify the proposed rollout.</p><p>(“Verify applicability” is my interpretation of the talk’s “Verify” step.)</p></div></details></div>
+          </article>
+          <article class="reading-entry" role="listitem">
+            <div class="reading-date">
+              <time datetime="2026-11-04">4</time>–<time datetime="2026-11-05">5 November 2026</time>
+            </div>
+            <div class="reading-content"><details class="reading-details"><summary>CDSM — M. Arora, “Estimating Heterogeneous Treatment Effects at Scale: A Marginal Treatment Effects Pipeline for Product Experimentation”</summary><div class="reading-notes"><p>Citation: Arora, M. (2026). Estimating heterogeneous treatment effects at scale: A marginal treatment effects pipeline for product experimentation [Conference presentation]. Causal Data Science Meeting 2026.</p></div></details></div>
+          </article>
           <article class="reading-entry" role="listitem">
             <div class="reading-date">
               <time datetime="2026-11-02">2 November 2026</time>
