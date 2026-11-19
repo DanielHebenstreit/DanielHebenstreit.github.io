@@ -1,6 +1,6 @@
 [
   {
-    "title": "CDSM — Debate: Nick Huntington-Klein & Vasilis Syrgkanis, “The role of agentic AI in causal inference”",
+    "title": "Causal Data Science Meeting — Debate: Nick Huntington-Klein & Vasilis Syrgkanis, “The role of agentic AI in causal inference”, Keynote",
     "url": "",
     "dateRead": "2026-11-04",
     "dateReadEnd": "2026-11-05",
@@ -11,7 +11,7 @@
     "order": 1
   },
   {
-    "title": "CDSM — Teppo Felin, Keynote",
+    "title": "Causal Data Science Meeting — Teppo Felin, Keynote",
     "url": "",
     "dateRead": "2026-11-04",
     "dateReadEnd": "2026-11-05",
@@ -23,44 +23,45 @@
     "order": 2
   },
   {
-    "title": "CDSM — J. Dul & G. Haan, “Better Business Decisions through a New Causal Perspective”",
+    "title": "Causal Data Science Meeting — J. Dul & G. Haan, “Better Business Decisions through a New Causal Perspective”",
     "url": "",
     "dateRead": "2026-11-04",
     "dateReadEnd": "2026-11-05",
-    "notes": null,
+    "notes": [
+      "Genuinely a new causal perspective I want to keep in mind: Instead of typically asking how much X affects Y, Necessary Condition Analysis asks whether a minimum level of X is required to achieve a certain level of Y. Potential bottlenecks are identified by looking at empty regions in the data, e.g., high sales might require sufficient employee training, even though training alone doesn't guarantee high sales."
+    ],
     "pinned": false,
     "order": 3
   },
   {
-    "title": "CDSM — A. Venugopal, J. Spiess, A. Feder & O. Feldman, “Causal Effect Estimation with Latent Textual Treatments”",
+    "title": "Causal Data Science Meeting — A. Venugopal, J. Spiess, A. Feder & O. Feldman, “Causal Effect Estimation with Latent Textual Treatments”",
     "url": "https://arxiv.org/abs/2602.15730",
     "dateRead": "2026-11-04",
     "dateReadEnd": "2026-11-05",
     "notes": [
-      "Citation: Feldman, O., Venugopal, A., Spiess, J., & Feder, A. (2026). Causal effect estimation with latent textual treatments. arXiv:2602.15730.",
-      "TBD soon."
+      "RQ: How can we measure how semantic textual features (e.g., aggressiveness) causally affect an outcome (e.g., persuasiveness), when other textual properties might also influence the outcome (e.g., emotionality)?",
+      "SAEs are used to identify features correlated with a target property in labeled text datasets (mean differences → L1 probing → feature persistence → Neuronpedia interpretations). Then use activation steering to generate text variants with different feature intensities, evaluated for intensity (controllability) and coherence (text quality) → IC Score. Treatment is defined as high vs. low feature intensity.",
+      "Next, text embeddings that are used as control, but they contain the treatment itself, so the positivity assumption is violated -> want an embedding containing all other relevant textual properties except the treatment, while preserving overlap and sufficient confounder information -> residualization to approximate this: a) Remove the treatment-predictable component of each embedding dimension b) PCA + dropping first component, which was found to contain substantial treatment information. Hurdle: We want to remove treatment information without removing important confounders, otherwise effect estimates may still be biased. Low treatment predictability does not guarantee unconfoundedness! (The authors theoretically account for remaining confounding, but the later synthetic outcomes are generated from already residualized embeddings → unconfoundedness effectively holds by construction, rather than being independently validated. Still unclear how well the approach preserves confounders in a “real” setting). An R-learner is used to estimate ATE/CATE for generated synthetic outcomes with known causal effects -> residualization improves effect recovery.",
+      "Main takeaway: Manipulating an SAE feature doesn't mean we isolate a single semantic property (even with high controllability + coherence). Residualization can help control for other properties, but might also remove important confounders."
     ],
     "pinned": true,
     "order": 4
   },
   {
-    "title": "CDSM — J. Vogel, M. Filipovic & J. Cordier, “Learning Whom to Discharge: Causal Machine Learning for ICU Patient Prioritization Under Capacity Constraints”",
+    "title": "Causal Data Science Meeting — J. Vogel, M. Filipovic & J. Cordier, “Learning Whom to Discharge: Causal Machine Learning for ICU Patient Prioritization Under Capacity Constraints”",
     "url": "",
     "dateRead": "2026-11-04",
     "dateReadEnd": "2026-11-05",
-    "notes": [
-      "Citation: Vogel, J., Filipovic, M., & Cordier, J. (2026). Learning whom to discharge: Causal machine learning for ICU patient prioritization under capacity constraints [Conference paper]. Causal Data Science Meeting 2026."
-    ],
+    "notes": null,
     "pinned": false,
     "order": 5
   },
   {
-    "title": "CDSM — A. Shankar, “Your Agent Ran the Experiment Wrong: Causal Guardrails for Analytical Agents”",
+    "title": "Causal Data Science Meeting — A. Shankar, “Your Agent Ran the Experiment Wrong: Causal Guardrails for Analytical Agents”",
     "url": "",
     "dateRead": "2026-11-04",
     "dateReadEnd": "2026-11-05",
     "notes": [
-      "Citation: Shankar, A. (2026). Your agent ran the experiment wrong: Causal guardrails for analytical agents [Conference presentation]. Causal Data Science Meeting 2026.",
       "How can AI agents reuse experimental results for new stakeholder questions without going beyond what the original study established?",
       "Propose Solution - Evidence gates:",
       "• Specify: Define the new question: population, intervention, comparator, outcome, and time horizon.",
@@ -77,17 +78,6 @@
     ],
     "pinned": false,
     "order": 6
-  },
-  {
-    "title": "CDSM — M. Arora, “Estimating Heterogeneous Treatment Effects at Scale: A Marginal Treatment Effects Pipeline for Product Experimentation”",
-    "url": "",
-    "dateRead": "2026-11-04",
-    "dateReadEnd": "2026-11-05",
-    "notes": [
-      "Citation: Arora, M. (2026). Estimating heterogeneous treatment effects at scale: A marginal treatment effects pipeline for product experimentation [Conference presentation]. Causal Data Science Meeting 2026."
-    ],
-    "pinned": false,
-    "order": 7
   },
   {
     "title": "ODSC — Marco Peixeiro, “Agentic Time Series Forecasting”",
