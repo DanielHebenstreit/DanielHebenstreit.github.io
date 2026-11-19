@@ -302,28 +302,31 @@ p { margin: 0 0 15px; }
   position: relative;
   border-bottom: 1px solid var(--line-soft);
 }
-.reading-details > summary {
+.reading-row {
   display: grid;
   grid-template-columns: 140px minmax(0, 1fr);
   gap: 24px;
   min-height: 54px;
   padding: 18px 0;
+}
+.reading-details > summary {
   list-style: none;
   cursor: pointer;
 }
 .reading-details > summary::-webkit-details-marker { display: none; }
-.reading-entry:has(.reading-source) .reading-details > summary { padding-inline-end: 50px; }
+.reading-entry:has(.reading-source) .reading-row { padding-inline-end: 50px; }
 .reading-details[open] > summary { padding-bottom: 7px; }
 .reading-date { color: var(--muted); font-size: 11.5px; font-variant-numeric: tabular-nums; }
 .pin-marker { display: block; margin-top: 4px; color: var(--blue-deep); font-size: 10px; font-weight: 700; }
 .reading-title {
   position: relative;
+  margin: 0;
   padding-inline-start: 16px;
   color: var(--ink);
   font: 650 15px/1.55 var(--sans);
   overflow-wrap: anywhere;
 }
-.reading-title::before {
+.reading-details .reading-title::before {
   position: absolute;
   top: .58em;
   inset-inline-start: 1px;
@@ -353,7 +356,7 @@ p { margin: 0 0 15px; }
 .reading-notes { max-width: 790px; margin: 0 0 18px 164px; color: var(--ink-soft); font-size: 13.5px; }
 .reading-notes p { margin: 0; }
 .reading-notes p + p { margin-top: 8px; }
-.reading-citation { margin-top: 12px; }
+.reading-notes > p + .reading-citation { margin-top: 12px; }
 .reading-citation summary { width: fit-content; color: var(--blue); font-weight: 650; cursor: pointer; }
 .reading-citation p { margin-top: 5px; overflow-wrap: anywhere; white-space: pre-line; }
 .empty-state { max-width: 660px; padding: 26px 0 8px; }
@@ -402,7 +405,7 @@ p { margin: 0 0 15px; }
   .collage-figure { width: min(300px, 92%); margin-left: auto !important; }
   .section-heading-row { display: block; }
   .section-note { margin-top: 8px; text-align: left; }
-  .reading-details > summary { grid-template-columns: 1fr; gap: 5px; }
+  .reading-row { grid-template-columns: 1fr; gap: 5px; }
   .reading-notes { margin-left: 0; }
   .pin-marker { display: inline; margin: 0 0 0 8px; }
   .footer-row { min-height: 88px; flex-direction: column; align-items: flex-start; justify-content: center; gap: 4px; }
